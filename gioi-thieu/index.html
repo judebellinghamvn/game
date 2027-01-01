@@ -201,13 +201,13 @@ footer{background:var(--night);padding-top:clamp(56px,7vw,96px);overflow:hidden}
 .duong{position:relative;height:140px;margin-top:8px;border-bottom:16px solid #46506b;box-shadow:inset 0 -4px #8d97b3}.duong span{position:absolute;bottom:0;--s:2.5px;animation:buoc .72s steps(8) infinite,qua 34s linear infinite;animation-play-state:paused}.duong.chay span{animation-play-state:running}
 .d-chip{--u:url(img/chip-di.png);--w0:23;--h0:48;--n:8}.d-tho{--u:url(img/tho-di.png);--w0:20;--h0:32;--n:8}.duong .d-tho{animation-delay:-.2s,-32.9s}.duong .d-chip{animation-delay:0s,-34s}
 .duong .nguoi{z-index:0;background-position:0 0}@keyframes buoc{to{background-position-x:114.2857%}}@keyframes qua{from{left:-80px}to{left:calc(100% + 20px)}}
-footer .nho{padding-block:22px 36px;font-size:14px;line-height:1.6;color:#c9bfe8;display:grid;gap:6px;max-width:none}footer .nho p{max-width:80em}footer .nho a{display:inline-block}
+footer .nho{padding-block:22px 36px;font-size:14px;line-height:1.6;color:#c9bfe8;display:grid;gap:6px;max-width:none}footer .nho p{max-width:80em}footer .nho .vui{font-size:17px;font-weight:600;color:var(--gold);margin-bottom:6px}footer .nho a{display:inline-block}
 @media (prefers-reduced-motion:reduce){.duong .d-chip{left:var(--g)}.duong .d-tho{left:calc(var(--g) + 70px)}}
 </style>
 <footer>
 <div class="goi in"><h2>CHIP và THỎ đang đợi ở chân tháp</h2><a class="btn" data-choi href="https://judebellinghamvn.github.io/game/">Chơi ngay</a></div>
 <div class="duong" id="duong" aria-hidden="true"><span class="nguoi d-tho"></span><span class="nguoi d-chip"></span></div>
-<div class="nho in"><p>Đường phố trong game vẽ theo dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright">những người đóng góp OpenStreetMap</a>. Tên quán, khu vui chơi thuộc về chủ của chúng; game không do các nơi này làm.</p><p>Game rút ngắn đường đi cho dễ chơi. Trước chuyến đi thật, hãy xem lại địa chỉ, giờ mở cửa và giá vé.</p></div>
+<div class="nho in"><p class="vui">Game này tạo ra với nội dung vui vẻ, giải trí cá nhân, không phục vụ bất cứ hình thức kinh doanh, lợi nhuận nào.</p><p>Đường phố trong game vẽ theo dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright">những người đóng góp OpenStreetMap</a>. Tên quán, khu vui chơi thuộc về chủ của chúng; game không do các nơi này làm.</p><p>Game rút ngắn đường đi cho dễ chơi. Trước chuyến đi thật, hãy xem lại địa chỉ, giờ mở cửa và giá vé.</p></div>
 </footer>
 
 <script src="du-lieu.js"></script>

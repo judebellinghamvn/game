@@ -23,3 +23,7 @@ Game pixel đi tham quan Nha Trang cùng CHIP và THỎ: Tháp Trầm Hương, b
 Đi theo mũi tên vàng để tới nhiệm vụ tiếp theo. Lên xe buýt để ra đảo Hòn Tre.
 
 Trên iPhone: mở bằng Safari, chọn Chia sẻ rồi Thêm vào MH chính để mở như một ứng dụng.
+
+## Mục đích
+
+Game này tạo ra với nội dung vui vẻ, giải trí cá nhân, không phục vụ bất cứ hình thức kinh doanh, lợi nhuận nào.
