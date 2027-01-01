@@ -8,7 +8,7 @@
 <meta property="og:title" content="Du lịch Việt Nam – Màn 1: Nha Trang">
 <meta property="og:description" content="Game pixel đi tham quan Nha Trang cùng CHIP và THỎ: Tháp Trầm Hương, bãi biển, các quán nổi tiếng và đảo Hòn Tre. Chơi ngay trên điện thoại hoặc máy tính.">
 <meta property="og:url" content="https://judebellinghamvn.github.io/game/">
-<meta property="og:image" content="https://judebellinghamvn.github.io/game/cover.png">
+<meta property="og:image" content="https://judebellinghamvn.github.io/game/cover.png?v=7b891a49">
 <meta property="og:image:width" content="640">
 <meta property="og:image:height" content="360">
 <meta property="og:locale" content="vi_VN">
@@ -28,7 +28,7 @@
 html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:var(--night);color:#fff;font:24px/1.15 "DLVN Pixel",ui-monospace,monospace;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 #canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0;touch-action:none;visibility:hidden}
 /* the start picture: a 16:9 sheet, turned a quarter when the phone is held upright */
-#load{position:fixed;left:50%;top:50%;width:min(100vw,177.78vh);aspect-ratio:16/9;transform:translate(-50%,-50%);background:var(--night) url(cover.png) center/100% 100%;image-rendering:pixelated;container-type:size}
+#load{position:fixed;left:50%;top:50%;width:min(100vw,177.78vh);aspect-ratio:16/9;transform:translate(-50%,-50%);background:var(--night) url(cover.png?v=7b891a49) center/100% 100%;image-rendering:pixelated;container-type:size}
 .turn #load{width:min(100vh,177.78vw);transform:translate(-50%,-50%) rotate(90deg)}
 @supports(height:100dvh){#load{width:min(100vw,177.78dvh)}.turn #load{width:min(100dvh,177.78vw)}}
 #box{position:absolute;left:50%;top:81.5%;width:40cqw;min-width:236px;min-height:27cqh;transform:translate(-50%,-50%);background:var(--panel);border:3px solid var(--cream);outline:3px solid var(--night);display:grid;align-content:center;justify-items:center;gap:8px;padding:8px 14px;text-align:center}
