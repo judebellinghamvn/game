@@ -1,2 +1,8 @@
 *.wasm binary
 *.png binary
+*.exe binary
+*.apk binary
+*.webp binary
+*.mp4 binary
+*.woff2 binary
+*.jpg binary

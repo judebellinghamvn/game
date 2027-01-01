@@ -4,6 +4,10 @@
 
 **Chơi ngay: https://judebellinghamvn.github.io/game/**
 
+- Trang giới thiệu: https://judebellinghamvn.github.io/game/gioi-thieu/
+- Tải cho Windows 10, 11: [DuLichVietNam-Setup.exe](https://judebellinghamvn.github.io/game/tai-ve/DuLichVietNam-Setup.exe)
+- Tải cho Android 7 trở lên: [DuLichVietNam-Android.apk](https://judebellinghamvn.github.io/game/tai-ve/DuLichVietNam-Android.apk)
+
 Game pixel đi tham quan Nha Trang cùng CHIP và THỎ: Tháp Trầm Hương, bãi biển, các quán nổi tiếng và đảo Hòn Tre. Chơi trên trình duyệt của điện thoại hoặc máy tính, không cần cài.
 
 ## Cách chơi

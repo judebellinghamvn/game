@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Du lịch Việt Nam, game pixel dạo chơi Nha Trang</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Game pixel dạo chơi Nha Trang cùng CHIP và THỎ, từ Tháp Trầm Hương ra tới đảo Hòn Tre. Mở bằng trình duyệt là chơi.">
+<link rel="canonical" href="https://judebellinghamvn.github.io/game/gioi-thieu/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Du lịch Việt Nam, game pixel dạo chơi Nha Trang">
+<meta property="og:description" content="Game pixel dạo chơi Nha Trang cùng CHIP và THỎ, từ Tháp Trầm Hương ra tới đảo Hòn Tre. Mở bằng trình duyệt là chơi.">
+<meta property="og:url" content="https://judebellinghamvn.github.io/game/gioi-thieu/">
+<meta property="og:image" content="https://judebellinghamvn.github.io/game/gioi-thieu/img/chia-se.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120c33">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="font/dlvn-pixel.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"DLVN Pixel";src:url(font/dlvn-pixel.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url(font/be-vietnam-pro-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;src:url(font/be-vietnam-pro-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url(font/be-vietnam-pro-vietnamese-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;src:url(font/be-vietnam-pro-vietnamese-600-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+/* màu lấy từ game: viền mực, khung tím đêm, kem bưu thiếp, vàng hoa cúc, hồng áo dài, xanh biển */
+:root{color-scheme:light;--ink:#2b1730;--night:#120c33;--panel:#1f1740;--cream:#fff3cf;--gold:#ffd24a;--rose:#c8325f;--rose2:#a81f4a;--pink:#f7a3b7;--sea:#0b7480;--deep:#064f63;--sun:#ffcb3d;--px:"DLVN Pixel",ui-monospace,monospace;--w:1240px;--g:max(16px,calc((100vw - var(--w))/2));--bar:60px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:#fff;font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;image-rendering:pixelated}h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}ol,ul{list-style:none}
+p,li{text-wrap:pretty}h2{font:400 clamp(32px,4.4vw,56px)/1.08 var(--px);text-wrap:balance}h3{font:400 24px/1.2 var(--px)}
+a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.in{padding-inline:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:4px 22px 6px;font:400 24px/1 var(--px);text-decoration:none;white-space:nowrap;color:#fff;background:var(--rose);box-shadow:inset 0 3px #ff7ea2,0 -4px var(--ink),0 4px var(--ink),-4px 0 var(--ink),4px 0 var(--ink);transition:background .12s,transform .12s}
+.btn:hover{background:#dd3f6e;transform:translateY(-2px)}.btn:active{background:var(--rose2);transform:translateY(2px)}
+.btn.b2{background:#4b3c8c;box-shadow:inset 0 3px #7f6fc4,0 -4px var(--ink),0 4px var(--ink),-4px 0 var(--ink),4px 0 var(--ink)}.btn.b2:hover{background:#5d4ca6}
+.box{background:var(--panel);color:#fff;margin:7px;box-shadow:0 -4px var(--cream),0 4px var(--cream),-4px 0 var(--cream),4px 0 var(--cream),0 -7px var(--ink),0 7px var(--ink),-7px 0 var(--ink),7px 0 var(--ink),-4px -4px var(--ink),4px -4px var(--ink),-4px 4px var(--ink),4px 4px var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-999px;top:0;z-index:9;background:var(--gold);color:var(--ink);padding:10px 16px}.skip:focus{left:0}
+header{position:sticky;top:0;z-index:5;height:var(--bar);background:var(--night);display:flex;align-items:center;gap:28px;padding-inline:var(--g)}
+header .ten{display:flex;align-items:center;gap:10px;margin-right:auto;font:400 24px/1 var(--px);color:var(--gold);text-decoration:none;white-space:nowrap}
+header .ten img{width:36px;height:36px}header nav{display:flex;gap:26px}
+header nav a{text-decoration:none;font-weight:600;font-size:16px;line-height:44px;box-shadow:inset 0 0 var(--gold);transition:box-shadow .15s}header nav a:hover{box-shadow:inset 0 -3px var(--gold)}
+header .btn{min-height:40px;padding:2px 16px 4px;box-shadow:inset 0 3px #ff7ea2}
+@media(max-width:860px){header nav{display:none}header .btn{min-height:44px}}
+.mo{position:relative;height:calc(100svh - var(--bar));min-height:560px;max-height:1100px;overflow:hidden;background:#1c9aa4}
+.mo video,.mo>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.mo .chu{position:absolute;right:var(--g);top:0;bottom:0;width:min(560px,44vw);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(24px,4vh,44px);padding-block:24px}
+.logo{display:grid;justify-items:center;width:100%;--k:min(3px,.24vw,.34svh)}
+.logo img{width:auto}.logo .s{height:calc(25*var(--k));margin-bottom:calc(-2*var(--k));animation:roi .5s .55s steps(7) both}.logo .a{height:calc(43*var(--k));animation:roi .5s .15s steps(7) both}.logo .b{height:calc(52*var(--k));margin-top:calc(1*var(--k));animation:roi .5s .35s steps(7) both}
+.logo span{font:400 calc(8.5*var(--k))/1.2 var(--px);color:#fff;margin-top:calc(4*var(--k));padding:calc(1*var(--k)) calc(5*var(--k)) calc(2*var(--k));background:var(--ink)}
+@keyframes roi{from{transform:translateY(-70vh)}}
+.mo .box{padding:20px 24px 24px;text-align:center;width:calc(100% - 14px)}.mo .box p{font-size:18px;line-height:1.5;text-wrap:balance}
+.nut{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:18px}
+.dung{position:absolute;left:var(--g);bottom:16px;width:44px;height:44px;background:var(--panel);display:grid;place-items:center}.dung i{width:14px;height:16px;border:solid #fff;border-width:0 5px}.dung[aria-pressed=true] i{border:0;width:0;height:0;border-left:15px solid #fff;border-block:9px solid transparent}
+@media(max-width:860px){.mo{max-height:860px}.mo video,.mo>picture img{object-position:50% 50%}.mo .chu{left:0;right:0;width:auto;justify-content:space-between;padding:22px 16px 20px}.logo{--k:min(1.9px,.5vw,.24svh)}.mo .box{padding:16px 16px 20px}.mo .box p{font-size:17px}.nut{gap:16px}.nut .btn{flex:1 1 130px;padding-inline:10px}.dung{top:auto;bottom:auto;left:auto;right:10px;top:10px}}
+</style>
+<a class="skip" href="#chuyen-di">Tới nội dung</a>
+<header>
+<a class="ten" href="#dau"><img src="img/av-chip.png" alt="" width="48" height="48">Du lịch Việt Nam</a>
+<nav aria-label="Các phần"><a href="#chuyen-di">Trong game</a><a href="#ban-do">Bản đồ</a><a href="#nhan-vat">Nhân vật</a><a href="#hon-tre">Hòn Tre</a><a href="#tai-ve">Tải về</a></nav>
+<a class="btn" data-choi href="https://judebellinghamvn.github.io/game/">Chơi ngay</a>
+</header>
+<main>
+<section class="mo" id="dau">
+<picture><source media="(max-width:860px)" srcset="img/hero-doc.webp"><img src="img/hero.webp" alt="Tháp Trầm Hương bên bãi biển Nha Trang buổi sáng, vẽ kiểu pixel" width="960" height="544"></picture>
+<video id="canh" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="chu">
+<h1 class="logo"><img class="s" src="img/sao.png" alt="" width="23" height="25"><img class="a" src="img/logo1.png" alt="Du lịch" width="153" height="43"><img class="b" src="img/logo2.png" alt="Việt Nam" width="180" height="52"><span>Màn 1: Nha Trang</span></h1>
+<div class="box"><p>Game pixel dạo chơi Nha Trang cùng CHIP và THỎ, từ Tháp Trầm Hương ra tới đảo Hòn Tre.</p><div class="nut"><a class="btn" data-choi href="https://judebellinghamvn.github.io/game/">Chơi ngay</a><a class="btn b2" href="#tai-ve">Tải về máy</a></div></div>
+</div>
+<button class="dung" id="dung" aria-pressed="false" aria-label="Tạm dừng hình động"><i></i></button>
+</section>
+
+<style>
+.di{background:var(--sea);padding-block:clamp(56px,8vw,104px)}
+.di h2{max-width:16em}.di>p{max-width:38em;margin-top:16px;font-size:18px}
+.man{position:relative;background:var(--ink);box-shadow:0 0 0 6px var(--ink);overflow:hidden;aspect-ratio:16/9}.man video,.man img{width:100%;height:100%;object-fit:cover}
+.hai{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:center;margin-top:clamp(36px,5vw,64px)}
+.hai.nguoc{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.hai.nguoc .man{order:2}
+.hai h3{font-size:clamp(24px,2.6vw,32px)}.hai p{margin-top:12px;max-width:34em}
+.thiep{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}.thiep img{width:100%;height:auto;box-shadow:0 0 0 4px var(--ink);transition:transform .15s}.thiep img:hover{transform:translateY(-4px)}
+.cuoi{margin-top:clamp(40px,6vw,80px)}.cuoi p{max-width:36em;margin-top:12px}.cuoi h3{font-size:clamp(24px,2.6vw,32px)}
+@media(max-width:860px){.hai,.hai.nguoc{grid-template-columns:minmax(0,1fr);gap:20px}.hai.nguoc .man{order:0}.man{margin-inline:calc(-1*var(--g));box-shadow:0 6px var(--ink),0 -6px var(--ink)}.thiep{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--g));padding:6px var(--g) 10px;scroll-padding-left:var(--g)}.thiep img{flex:0 0 76%;width:76%;scroll-snap-align:start}}
+</style>
+<section class="di in" id="chuyen-di">
+<h2>Một chuyến Nha Trang ngay trong game</h2>
+<p>Đi bộ, ngồi xích lô hay lên xe buýt đều được. Ghé quán nào, chơi trò gì trước là do bạn chọn.</p>
+<div class="hai"><div class="man"><video muted loop playsinline preload="none" poster="img/pho.webp" data-src="vid/pho.mp4" aria-label="CHIP và THỎ chọn món ở quán Phở Hồng rồi bưng tô phở"></video></div><div><h3>19 quán có thật, mỗi quán 4 món</h3><p>Phở Hồng, Nem Đặng Văn Quyên, Bún cá Nguyên Loan, Ốc Xuân Anh… nằm đúng con phố ngoài đời. Nhặt hoa cúc dọc đường để trả tiền món.</p></div></div>
+<div class="hai nguoc"><div class="man"><video muted loop playsinline preload="none" poster="img/buyt.webp" data-src="vid/buyt.mp4" aria-label="Xe buýt mui trần chạy qua Tháp Trầm Hương"></video></div><div><h3>Xe buýt mui trần dọc đường Trần Phú</h3><p>Ngồi tầng trên ngắm tháp, quảng trường và bãi biển. Trạm cuối là Cầu Đá, nơi đón cáp treo ra đảo.</p></div></div>
+<div class="hai"><div class="man"><video muted loop playsinline preload="none" poster="img/moto.webp" data-src="vid/moto.mp4" aria-label="CHIP lái mô tô nước qua phao cam ngoài vịnh"></video></div><div><h3>Mô tô nước ngoài vịnh</h3><p>Lái qua 8 phao cam, lách giữa thuyền buồm, dù kéo và cá heo. Còn 7 hoạt động khác: dù kéo, cano, xích lô, thuyền sông Cái, múa Chăm…</p></div></div>
+<div class="cuoi"><h3>Bưu thiếp chụp ở 8 địa danh</h3><p>Đứng đúng chỗ, bấm chụp, CHIP và THỎ tạo dáng. Ảnh lưu thành bưu thiếp để bạn giữ lại.</p>
+<div class="thiep" tabindex="0" role="group" aria-label="Bốn tấm bưu thiếp trong game"><img loading="lazy" src="img/bt-thap.webp" alt="Bưu thiếp Tháp Trầm Hương" width="408" height="268"><img loading="lazy" src="img/bt-bien.webp" alt="Bưu thiếp biển Nha Trang" width="408" height="268"><img loading="lazy" src="img/bt-ponagar.webp" alt="Bưu thiếp Tháp Bà Ponagar" width="408" height="268"><img loading="lazy" src="img/bt-chodam.webp" alt="Bưu thiếp Chợ Đầm" width="408" height="268"></div></div>
+</section>
+
+<style>
+.bd{background:var(--night);position:relative}.bd .dau{padding-block:clamp(48px,6vw,80px) 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}
+.bd .dau p{margin-top:14px;max-width:40em}.loc{display:flex;gap:10px;flex-wrap:wrap}
+.loc button{min-height:44px;padding:2px 16px 4px;font:400 24px/1 var(--px);background:var(--panel);box-shadow:inset 0 0 0 3px #43357c}.loc button:hover{background:#33276a}.loc button[aria-pressed=true]{background:var(--gold);color:var(--ink);box-shadow:none}
+.khung{position:relative;height:min(760px,calc(100svh - var(--bar)));overflow:hidden;background:#1a8fa0;cursor:grab}.khung.keo{cursor:grabbing;scroll-behavior:auto}
+.dat{position:relative;width:max(2296px,100vw);aspect-ratio:4592/2416}.dao .dat{width:max(2100px,100vw);aspect-ratio:3152/1936}.dat>img{width:100%;height:100%;-webkit-user-drag:none;user-select:none;image-rendering:auto}
+.ghim{position:absolute;width:40px;height:40px;margin:-36px 0 0 -20px;display:grid;place-items:end center}.ghim[hidden]{display:none}
+.ghim i{width:20px;height:20px;background:var(--c);box-shadow:0 -3px var(--ink),0 3px var(--ink),-3px 0 var(--ink),3px 0 var(--ink),inset 0 4px #fff8;margin-bottom:10px;position:relative;transition:transform .12s}.ghim i::after{content:"";position:absolute;left:7px;top:23px;width:6px;height:7px;background:var(--ink)}
+.ghim:hover i{transform:translateY(-4px)}.ghim[aria-pressed=true]{z-index:2}.ghim[aria-pressed=true] i{width:32px;height:32px;margin-bottom:10px;animation:nhun 1s steps(4) infinite alternate}.ghim[aria-pressed=true] i::after{left:13px;top:35px}
+@keyframes nhun{to{transform:translateY(-8px)}}
+.c-sao{--c:var(--gold)}.c-an{--c:#e5433f}.c-bien{--c:#3d8ef0}.c-cay{--c:#5fb53a}.c-choi{--c:#a66be0}
+.the{position:absolute;left:var(--g);bottom:24px;width:372px;z-index:3}.the img{width:100%;height:auto;aspect-ratio:480/250;object-fit:cover}.the .noi{padding:12px 18px 18px;min-height:196px;display:flex;flex-direction:column}
+.the small{font-size:14px;font-weight:600;color:var(--gold)}.the h3{color:#fff;margin-top:2px}.the p{font-size:16px;line-height:1.5;margin-top:6px}.the .di2{display:flex;gap:10px;margin-top:auto;padding-top:14px}.the .di2 button{flex:1;min-height:44px;font:400 24px/1 var(--px);padding:2px 8px 4px;background:#43357c}.the .di2 button:hover{background:#5a48a0}.the .di2 button+button{background:var(--rose)}.the .di2 button+button:hover{background:#dd3f6e}
+@media(max-width:860px){.bd .dau{grid-template-columns:minmax(0,1fr)}.loc button{padding-inline:12px}.khung{height:min(500px,62svh);overflow-x:auto;overflow-y:hidden;cursor:auto;scrollbar-width:none}.khung::-webkit-scrollbar{display:none}.dat,.dao .dat{height:100%;width:auto}.the{position:relative;left:auto;bottom:auto;width:auto;margin:-28px 16px 0}.khung+.the{margin-bottom:0}.bd{padding-bottom:40px}.the .noi{min-height:190px}.the .anh{aspect-ratio:480/210}}
+@media(min-width:861px) and (pointer:coarse){.khung{overflow-x:auto;overflow-y:hidden}.dat,.dao .dat{height:100%;width:auto;min-width:0}}
+</style>
+<section class="bd" id="ban-do">
+<div class="dau in"><div><h2>Bản đồ Nha Trang vẽ theo phố thật</h2><p>17 địa danh, 19 quán và 8 hoạt động xếp theo vị trí ngoài đời. Khu xa tháp được kéo lại gần hơn một chút để đi bộ không quá lâu. Bấm vào ghim để xem.</p></div><div class="loc" role="group" aria-label="Lọc ghim"><button data-g="dia-danh">Địa danh</button><button data-g="quan">Quán ăn</button><button data-g="hoat-dong">Hoạt động</button></div></div>
+<div class="khung" data-map="town"><div class="dat"><img loading="lazy" src="img/nhatrang.webp" alt="Toàn cảnh Nha Trang trong game: biển, đường Trần Phú, Tháp Trầm Hương, sông Cái và Tháp Bà" width="2296" height="1208" draggable="false"></div></div>
+</section>
+
+<style>
+.nv{background:var(--sun);color:var(--ink);padding-block:clamp(56px,7vw,96px)}.nv .tren{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px;align-items:end}
+.chon{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,32px);margin-top:36px}
+.chon button{position:relative;height:clamp(330px,40vw,460px);margin:7px;background:#2b2260;overflow:hidden;text-align:left;transition:background .15s;display:block}
+.chon .box::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:#0002}
+.chon button[aria-pressed=true]{background:#8a2450}.chon button.t[aria-pressed=true]{background:#1f5f9c}
+.nguoi{position:absolute;bottom:13%;z-index:1;--s:5px;width:calc(var(--w0)*var(--s));height:calc(var(--h0)*var(--s));background:var(--u) 0 0/calc(var(--n)*100%) 100% no-repeat;image-rendering:pixelated}
+.n-chip{--u:url(img/chip-pose.png);--w0:23;--h0:46;--n:4}.n-tho{--u:url(img/tho-pose.png);--w0:23;--h0:32;--n:4}
+.chon .chinh{left:20%;--s:clamp(4px,.54vw,7.6px)}.chon .n-tho.chinh{--s:clamp(5px,.66vw,9.4px)}.chon .theo{right:13%;--s:clamp(2.6px,.34vw,5px)}
+.chon button[aria-pressed=true] .chinh{animation:vui 1.1s steps(1) infinite,nhay .55s steps(5) infinite alternate}@keyframes vui{0%{background-position-x:66.67%}50%{background-position-x:100%}}@keyframes nhay{to{transform:translateY(-26px)}}
+.chon b{position:absolute;z-index:1;left:16px;top:12px;font:400 32px/1.1 var(--px);color:#fff}.chon em{position:absolute;z-index:1;right:16px;top:20px;font:400 16px/1.2 var(--px);font-style:normal;color:var(--gold);visibility:hidden}.chon button[aria-pressed=true] em{visibility:visible}
+.nv .loi{margin-top:24px;min-height:3.4em;font-size:18px;max-width:44em}
+@media(max-width:700px){.nv .tren{grid-template-columns:minmax(0,1fr)}.chon{gap:8px;margin-inline:-7px}.chon button{height:300px;margin:7px}.chon .chinh{left:9%;--s:4.2px}.chon .n-tho.chinh{--s:4.8px}.chon .theo{right:6%;--s:2.2px}.chon b{left:12px;font-size:32px}.chon em{top:auto;bottom:10px;right:12px}}
+</style>
+<section class="nv in" id="nhan-vat">
+<div class="tren"><h2>Chọn CHIP hay THỎ?</h2><p>Chơi một mình thì bạn chọn một người, người kia tự đi theo. Trên máy tính, hai người chơi chung được trên một bàn phím.</p></div>
+<div class="chon"><button class="box c" aria-pressed="true" data-n="chip"><b>CHIP</b><em>Bạn chọn</em><span class="nguoi n-chip chinh"></span><span class="nguoi n-tho theo"></span></button><button class="box t" aria-pressed="false" data-n="tho"><b>THỎ</b><em>Bạn chọn</em><span class="nguoi n-tho chinh"></span><span class="nguoi n-chip theo"></span></button></div>
+<p class="loi" id="loi" aria-live="polite">CHIP búi tóc cao, mặc áo dài hồng, đeo túi vàng. THỎ đi theo phía sau.</p>
+</section>
+
+<style>
+.ht{background:var(--deep)}.ht .tren2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center;padding-block:clamp(56px,7vw,96px)}
+.chang{margin-top:28px;position:relative}.chang li{position:relative;padding:0 0 22px 44px}.chang li::before{content:"";position:absolute;left:0;top:5px;width:20px;height:20px;background:var(--gold);box-shadow:0 0 0 3px var(--ink);z-index:1}.chang li:not(:last-child)::after{content:"";position:absolute;left:8px;top:28px;bottom:-4px;width:4px;background:repeating-linear-gradient(#fff 0 8px,#0000 8px 14px)}.chang li:last-child{padding-bottom:0}
+.chang b{display:block;font:400 24px/1.25 var(--px)}.ht .dau{padding-top:0}
+@media(max-width:860px){.ht .tren2{grid-template-columns:minmax(0,1fr)}.ht .man{order:0}}
+</style>
+<section class="ht bd" id="hon-tre">
+<div class="tren2 in"><div><h2>Ra đảo Hòn Tre như đi thật</h2><ol class="chang"><li><b>Đón xe buýt mui trần</b>Từ trạm cạnh biển, chạy dọc Trần Phú tới Cầu Đá.</li><li><b>Mua vé ở quầy</b>Chọn vé cáp treo hoặc vé vào VinWonders, trả bằng hoa cúc.</li><li><b>Qua vịnh</b>Ngồi cáp treo hơn 2,6 km trên biển, hoặc tự lái tàu cao tốc.</li><li><b>Lên đảo</b>Một bản đồ mới với 26 điểm để khám phá.</li></ol></div><div class="man"><video muted loop playsinline preload="none" poster="img/cap.webp" data-src="vid/cap.mp4" aria-label="CHIP và THỎ ngồi cáp treo qua vịnh Nha Trang"></video></div></div>
+<div class="dau in"><div><h2>26 điểm trên đảo</h2><p>Ghim tím là trò chơi được, ghim vàng là nơi ghé xem.</p></div><div class="loc" role="group" aria-label="Lọc ghim trên đảo"><button data-g="choi">Chơi được</button><button data-g="ghe">Ghé xem</button></div></div>
+<div class="khung dao" data-map="isle"><div class="dat"><img loading="lazy" src="img/hontre.webp" alt="Đảo Hòn Tre trong game: vòng quay, lâu đài, công viên nước, ga cáp treo và dòng chữ Vinpearl trên núi" width="2100" height="1290" draggable="false"></div></div>
+</section>
+
+<style>
+.gio{position:relative;height:calc(100svh - var(--bar));min-height:540px;max-height:1000px;overflow:hidden;background:#0c2a55}
+.gio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.gio .box{position:absolute;right:var(--g);bottom:32px;width:min(460px,calc(100vw - 46px));padding:20px 24px 22px}.gio h2{font-size:32px}
+.gio input{appearance:none;width:100%;height:44px;margin:6px 0 0;background:none;display:block;cursor:ew-resize}
+.gio input::-webkit-slider-runnable-track{height:12px;background:linear-gradient(90deg,#ffd98a,#7fd6ea 33%,#ff9a5c 66%,#2b3a9a);box-shadow:0 0 0 3px var(--ink)}.gio input::-moz-range-track{height:12px;background:linear-gradient(90deg,#ffd98a,#7fd6ea 33%,#ff9a5c 66%,#2b3a9a);box-shadow:0 0 0 3px var(--ink)}
+.gio input::-webkit-slider-thumb{appearance:none;width:28px;height:36px;margin-top:-12px;background:var(--rose);border:0;box-shadow:inset 0 3px #ff7ea2,0 0 0 4px #fff}.gio input::-moz-range-thumb{width:28px;height:36px;border:0;border-radius:0;background:var(--rose);box-shadow:inset 0 3px #ff7ea2,0 0 0 4px #fff}
+.buoi{display:flex;justify-content:space-between}.buoi button{min-width:44px;min-height:44px;font:400 24px/1 var(--px);color:#b9addf}.buoi button:hover,.buoi button[aria-pressed=true]{color:var(--gold)}
+@media(max-width:860px){.gio{max-height:780px}.gio img{object-position:50% 40%}.gio .box{bottom:16px;right:16px;padding:16px 18px 12px}}
+</style>
+<section class="gio" id="sang-dem">
+<picture><source media="(max-width:860px)" srcset="img/gio-sang-doc.webp"><img src="img/gio-sang.webp" loading="lazy" alt="Vòng quay trên đảo Hòn Tre, kéo thanh bên dưới để đổi từ sáng sang đêm"></picture>
+<picture><source media="(max-width:860px)" srcset="img/gio-trua-doc.webp"><img src="img/gio-trua.webp" loading="lazy" alt="" style="opacity:0"></picture>
+<picture><source media="(max-width:860px)" srcset="img/gio-chieu-doc.webp"><img src="img/gio-chieu.webp" loading="lazy" alt="" style="opacity:0"></picture>
+<picture><source media="(max-width:860px)" srcset="img/gio-dem-doc.webp"><img src="img/gio-dem.webp" loading="lazy" alt="" style="opacity:0"></picture>
+<div class="box"><h2>Trời tối là vòng quay lên đèn</h2><input id="gio" type="range" min="0" max="3" step="0.01" value="0" aria-label="Giờ trong ngày" aria-valuetext="Sáng"><div class="buoi" id="buoi"><button>Sáng</button><button>Trưa</button><button>Chiều</button><button>Đêm</button></div></div>
+</section>
+
+<style>
+.nhv{background:var(--night);padding-block:clamp(56px,7vw,96px)}.nhv .hai{margin-top:0;align-items:stretch}.nhv .man{aspect-ratio:auto;min-height:280px}
+.nhv ol{margin-top:22px;display:grid;gap:2px}.nhv li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-bottom:3px dotted #3d3174}.nhv li img{width:26px;height:auto}.nhv li b{font-weight:600}
+@media(max-width:860px){.nhv .man{aspect-ratio:16/10;min-height:0}}
+</style>
+<section class="nhv in" id="nhiem-vu"><div class="hai"><div class="man"><img loading="lazy" src="img/phao-hoa.webp" alt="Pháo hoa trên Tháp Trầm Hương khi hoàn thành màn 1" width="960" height="544" style="object-position:55% 40%"></div><div><h2>10 nhiệm vụ, xong hết có pháo hoa</h2><ol id="nv10"></ol></div></div></section>
+
+<style>
+.tv{background:var(--pink);color:var(--ink);padding-block:clamp(56px,7vw,96px)}.may{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:36px}
+.may li{background:#fff;padding:22px 22px 26px;box-shadow:0 -5px var(--ink),0 5px var(--ink),-5px 0 var(--ink),5px 0 var(--ink);display:flex;flex-direction:column;gap:8px}.may p{font-size:16px;line-height:1.5}.may .btn{align-self:stretch;padding-inline:8px;margin-top:auto}.may li::after{content:"";order:1;height:8px}.may .btn{order:2}.may small{font-size:14px;line-height:1.5;color:#5b4660}
+.phim{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 64px;margin-top:clamp(48px,6vw,80px)}.phim h2{font-size:clamp(32px,3.4vw,48px)}
+.phim table{width:100%;border-collapse:collapse;font-size:16px}.phim th,.phim td{text-align:left;padding:10px 12px 10px 0;border-bottom:3px solid var(--ink);vertical-align:top}.phim thead th{font:400 24px/1.1 var(--px);white-space:nowrap}.phim tbody th{font-weight:600}
+@media(max-width:1080px){.may{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.may{grid-template-columns:minmax(0,1fr);gap:24px;margin-inline:5px}.phim{grid-template-columns:minmax(0,1fr)}.phim table{font-size:15px}.phim thead th{font-size:16px}.phim th,.phim td{padding-right:8px}}
+</style>
+<section class="tv in" id="tai-ve">
+<h2>Chơi trên điện thoại hoặc máy tính</h2>
+<ul class="may">
+<li><h3>Trình duyệt</h3><p>Bấm là chơi, không cần cài. Lần đầu tải khoảng 32 MB, nên dùng Wi-Fi.</p><a class="btn" data-choi href="https://judebellinghamvn.github.io/game/">Chơi ngay</a></li>
+<li><h3>Windows</h3><p>Cho Windows 10 và 11, bản 64-bit.</p><small>Máy hiện cảnh báo màu xanh thì chọn Thông tin thêm, rồi Vẫn chạy.</small><a class="btn" href="https://judebellinghamvn.github.io/game/tai-ve/DuLichVietNam-Setup.exe">Tải 31 MB</a></li>
+<li><h3>Android</h3><p>Cho Android 7 trở lên, chơi không cần mạng.</p><small>Mở file, bật Cho phép từ nguồn này, rồi bấm Cài đặt.</small><a class="btn" href="https://judebellinghamvn.github.io/game/tai-ve/DuLichVietNam-Android.apk">Tải 32 MB</a></li>
+<li><h3>iPhone, iPad</h3><p>Mở game bằng Safari, chọn Chia sẻ, rồi Thêm vào MH chính.</p><small>Biểu tượng hiện trên màn hình chính như một ứng dụng.</small><a class="btn" data-choi href="https://judebellinghamvn.github.io/game/">Mở game</a></li>
+</ul>
+<div class="phim"><h2>Cách điều khiển</h2><table><thead><tr><th scope="col">Việc</th><th scope="col">Điện thoại</th><th scope="col">Bàn phím</th></tr></thead><tbody><tr><th scope="row">Đi lại</th><td>Cần xoay bên trái</td><td>W A S D</td></tr><tr><th scope="row">Chọn, mua, chụp ảnh</th><td>Nút A</td><td>E</td></tr><tr><th scope="row">Nhảy</th><td>Nút B</td><td>Phím cách</td></tr><tr><th scope="row">Mở bản đồ</th><td>Chạm bản đồ tròn</td><td>M</td></tr><tr><th scope="row">Tạm dừng</th><td>Nút II góc trên</td><td>Esc</td></tr></tbody></table></div>
+</section>
+</main>
+
+<style>
+footer{background:var(--night);padding-top:clamp(56px,7vw,96px);overflow:hidden}footer .goi{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between}footer h2{max-width:12em}
+.duong{position:relative;height:140px;margin-top:8px;border-bottom:16px solid #46506b;box-shadow:inset 0 -4px #8d97b3}.duong span{position:absolute;bottom:0;--s:2.5px;animation:buoc .72s steps(8) infinite,qua 34s linear infinite;animation-play-state:paused}.duong.chay span{animation-play-state:running}
+.d-chip{--u:url(img/chip-di.png);--w0:23;--h0:48;--n:8}.d-tho{--u:url(img/tho-di.png);--w0:20;--h0:32;--n:8}.duong .d-tho{animation-delay:-.2s,-32.9s}.duong .d-chip{animation-delay:0s,-34s}
+.duong .nguoi{z-index:0;background-position:0 0}@keyframes buoc{to{background-position-x:114.2857%}}@keyframes qua{from{left:-80px}to{left:calc(100% + 20px)}}
+footer .nho{padding-block:22px 36px;font-size:14px;line-height:1.6;color:#c9bfe8;display:grid;gap:6px;max-width:none}footer .nho p{max-width:80em}footer .nho a{display:inline-block}
+@media (prefers-reduced-motion:reduce){.duong .d-chip{left:var(--g)}.duong .d-tho{left:calc(var(--g) + 70px)}}
+</style>
+<footer>
+<div class="goi in"><h2>CHIP và THỎ đang đợi ở chân tháp</h2><a class="btn" data-choi href="https://judebellinghamvn.github.io/game/">Chơi ngay</a></div>
+<div class="duong" id="duong" aria-hidden="true"><span class="nguoi d-tho"></span><span class="nguoi d-chip"></span></div>
+<div class="nho in"><p>Đường phố trong game vẽ theo dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright">những người đóng góp OpenStreetMap</a>. Tên quán, khu vui chơi thuộc về chủ của chúng; game không do các nơi này làm.</p><p>Game rút ngắn đường đi cho dễ chơi. Trước chuyến đi thật, hãy xem lại địa chỉ, giờ mở cửa và giá vé.</p></div>
+</footer>
+
+<script src="du-lieu.js"></script>
+<script>
+{
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],it=matchMedia('(prefers-reduced-motion:reduce)').matches,hep=matchMedia('(max-width:860px)');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+// --- hình động: chỉ tải và chạy khi đang nhìn thấy
+const canh=$('#canh');let dung=it;canh.dataset.src=hep.matches?'vid/hero-doc.mp4':'vid/hero.mp4';
+const nhin=new Set(),chay=v=>{if(dung||!nhin.has(v)){v.pause();return}if(!v.src)v.src=v.dataset.src;const p=v.play();if(p)p.catch(()=>{})};
+const xem=new IntersectionObserver(L=>{for(const e of L){e.isIntersecting?nhin.add(e.target):nhin.delete(e.target);chay(e.target)}},{threshold:.25});
+$$('video').forEach(v=>xem.observe(v));canh.addEventListener('playing',()=>canh.style.opacity=1);canh.style.opacity=0;
+const nutDung=$('#dung'),ve=()=>{nutDung.setAttribute('aria-pressed',dung);nutDung.setAttribute('aria-label',dung?'Chạy hình động':'Tạm dừng hình động')};ve();
+nutDung.onclick=()=>{dung=!dung;ve();$$('video').forEach(chay);duong.classList.toggle('chay',!dung)};
+const duong=$('#duong');new IntersectionObserver(L=>{for(const e of L)duong.classList.toggle('chay',e.isIntersecting&&!dung)}).observe(duong);
+// --- bản đồ bấm được
+function banDo(khung){
+  const ten=khung.dataset.map,D=DU_LIEU[ten],phan=khung.closest('section'),dat=$('.dat',khung),loc=$$('.loc button',phan);let chon=-1,nhom;
+  const the=el('div','the box');const anh=el('img','anh');anh.width=480;anh.height=250;anh.alt='';const th=el('div','noi'),k=el('small'),h=el('h3'),t=el('p'),di=el('div','di2'),tr=el('button','','Điểm trước'),sau=el('button','','Điểm sau');di.append(tr,sau);th.append(k,h,t,di);the.append(anh,th);the.setAttribute('aria-live','polite');khung.after(the);
+  const ghim=D.map((d,i)=>{const b=el('button','ghim c-'+d.c);b.style.left=d.x+'%';b.style.top=d.y+'%';b.setAttribute('aria-label',d.n);b.title=d.n;b.append(el('i'));b.onclick=()=>{if(!keo.di)mo(i,true)};dat.append(b);return b});
+  function toi(d,mem){const W=dat.offsetWidth,H=dat.offsetHeight,rong=!hep.matches&&getComputedStyle(the).position==='absolute'?Math.min(.64,.5+200/khung.clientWidth):.5;khung.scrollTo({left:W*d.x/100-khung.clientWidth*rong,top:H*d.y/100-khung.clientHeight*.5,behavior:mem&&!it?'smooth':'auto'})}
+  function mo(i,mem){chon=i;const d=D[i];ghim.forEach((g,j)=>g.setAttribute('aria-pressed',j===i));anh.src='img/d/'+d.i+'.webp';k.textContent=d.k;h.textContent=d.n;t.textContent=(d.a?d.a+'. ':'')+d.t;toi(d,mem)}
+  const cung=()=>D.map((d,i)=>i).filter(i=>D[i].g===nhom),buoc=s=>{const L=cung(),j=L.indexOf(chon);mo(L[(j+s+L.length)%L.length],true)};tr.onclick=()=>buoc(-1);sau.onclick=()=>buoc(1);
+  function lc(g,dau){nhom=g;loc.forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));ghim.forEach((b,i)=>b.hidden=D[i].g!==g);mo(dau??cung()[0],false)}
+  loc.forEach(b=>b.onclick=()=>lc(b.dataset.g));
+  const keo={on:false,di:false};khung.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;Object.assign(keo,{on:true,di:false,x:e.clientX,y:e.clientY,l:khung.scrollLeft,t:khung.scrollTop})});
+  addEventListener('pointermove',e=>{if(!keo.on)return;const a=e.clientX-keo.x,b=e.clientY-keo.y;if(Math.abs(a)+Math.abs(b)>5){keo.di=true;khung.classList.add('keo')}if(keo.di){khung.scrollLeft=keo.l-a;khung.scrollTop=keo.t-b}});
+  addEventListener('pointerup',()=>{keo.on=false;khung.classList.remove('keo');setTimeout(()=>keo.di=false)});
+  const dauTien={town:['dia-danh',0],isle:['choi',17]}[ten];const bat=()=>lc(...dauTien);bat();new ResizeObserver(()=>toi(D[chon],false)).observe(khung);
+}
+$$('.khung').forEach(banDo);
+// --- chọn nhân vật
+const LOI={chip:'CHIP búi tóc cao, mặc áo dài hồng, đeo túi vàng. THỎ đi theo phía sau.',tho:'THỎ tết tóc hai bên, áo khoác hồng, áo in hình thỏ trắng và váy xanh. CHIP đi theo phía sau.'},nv=$$('.chon button');
+nv.forEach(b=>b.onclick=()=>{nv.forEach(q=>q.setAttribute('aria-pressed',q===b));$('#loi').textContent=LOI[b.dataset.n]});
+// --- sáng, trưa, chiều, đêm
+const g=$('#gio'),H4=$$('.gio img'),B4=$$('#buoi button'),TEN=['Sáng','Trưa','Chiều','Đêm'];
+const doi=()=>{const v=+g.value;H4.forEach((m,i)=>{if(i)m.style.opacity=Math.min(1,Math.max(0,v-i+1))});const k=Math.round(v);B4.forEach((b,i)=>b.setAttribute('aria-pressed',i===k));g.setAttribute('aria-valuetext',TEN[k])};g.addEventListener('input',doi);
+let ht;B4.forEach((b,i)=>b.onclick=()=>{cancelAnimationFrame(ht);const a=+g.value,t0=performance.now();const f=t=>{const u=it?1:Math.min(1,(t-t0)/700);g.value=a+(i-a)*u;doi();if(u<1)ht=requestAnimationFrame(f)};ht=requestAnimationFrame(f)});doi();
+// --- 10 nhiệm vụ
+const NV=[['Mua kem','nhặt 5 hoa cúc rồi ra Quảng trường 2/4'],['Ăn vặt','đủ 3 món ở chợ đêm'],['Chụp ảnh','ở 8 địa danh'],['Khám phá Hòn Tre','ghé 8 trong 26 điểm'],['Ghé quán nổi tiếng','8 trong 19 quán'],['Chơi hoạt động du lịch','5 trong 8 trò'],['Đón tàu','ở ga Nha Trang'],['Vuốt ve mèo','tìm đủ 5 bé'],['Lướt mô tô nước','qua 8 phao cam'],['Nhặt hoa cúc','tổng cộng 60 bông']];
+$('#nv10').append(...NV.map(([a,b])=>{const l=el('li'),m=el('img');m.src='img/hoa.png';m.alt='';const s=el('span');s.append(el('b','',a),', '+b);l.append(m,s);return l}));
+}
+</script>
+</body>
+</html>
