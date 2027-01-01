@@ -8,7 +8,7 @@
 <meta property="og:title" content="Du lịch Việt Nam – Màn 1: Nha Trang">
 <meta property="og:description" content="Game pixel đi tham quan Nha Trang cùng CHIP và THỎ: Tháp Trầm Hương, bãi biển, các quán nổi tiếng và đảo Hòn Tre. Chơi ngay trên điện thoại hoặc máy tính.">
 <meta property="og:url" content="https://judebellinghamvn.github.io/game/">
-<meta property="og:image" content="https://judebellinghamvn.github.io/game/cover.png?v=7b891a49">
+<meta property="og:image" content="https://judebellinghamvn.github.io/game/cover.png?v=5b63a8b5">
 <meta property="og:image:width" content="640">
 <meta property="og:image:height" content="360">
 <meta property="og:locale" content="vi_VN">
@@ -28,7 +28,7 @@
 html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:var(--night);color:#fff;font:24px/1.15 "DLVN Pixel",ui-monospace,monospace;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 #canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0;touch-action:none;visibility:hidden}
 /* the start picture: a 16:9 sheet, turned a quarter when the phone is held upright */
-#load{position:fixed;left:50%;top:50%;width:min(100vw,177.78vh);aspect-ratio:16/9;transform:translate(-50%,-50%);background:var(--night) url(cover.png?v=7b891a49) center/100% 100%;image-rendering:pixelated;container-type:size}
+#load{position:fixed;left:50%;top:50%;width:min(100vw,177.78vh);aspect-ratio:16/9;transform:translate(-50%,-50%);background:var(--night) url(cover.png?v=5b63a8b5) center/100% 100%;image-rendering:pixelated;container-type:size}
 .turn #load{width:min(100vh,177.78vw);transform:translate(-50%,-50%) rotate(90deg)}
 @supports(height:100dvh){#load{width:min(100vw,177.78dvh)}.turn #load{width:min(100dvh,177.78vw)}}
 #box{position:absolute;left:50%;top:81.5%;width:40cqw;min-width:236px;min-height:27cqh;transform:translate(-50%,-50%);background:var(--panel);border:3px solid var(--cream);outline:3px solid var(--night);display:grid;align-content:center;justify-items:center;gap:8px;padding:8px 14px;text-align:center}
@@ -52,7 +52,7 @@ html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;backgrou
 </main>
 <script>
 // Du lịch Việt Nam: page that loads the game (game.js + game.wasm, which holds the map, sprites and sound) and starts it on the first tap.
-const $=id=>document.getElementById(id), touch=matchMedia('(pointer:coarse)').matches, SIZE=31909257; let started=false;
+const $=id=>document.getElementById(id), touch=matchMedia('(pointer:coarse)').matches, SIZE=38232668; let started=false;
 // some frames refuse gamepads by throwing: the game then simply sees none
 if(navigator.getGamepads){const real=navigator.getGamepads.bind(navigator);try{Object.defineProperty(navigator,'getGamepads',{value:()=>{try{return real()}catch(e){return []}}})}catch(e){}}
 function turn(){document.documentElement.classList.toggle('turn',touch&&innerHeight>innerWidth)}
@@ -61,7 +61,7 @@ for(const t of ['gesturestart','contextmenu','dblclick'])document.addEventListen
 function say(t){$('msg').textContent=t}
 function fail(t){say(t);$('bar').hidden=true;$('go').hidden=false;$('go').textContent='TẢI LẠI';$('go').onclick=()=>location.reload()}
 async function grab(){
-  const r=await fetch('game.wasm?v=0649162b'); if(!r.ok)throw new Error('game.wasm '+r.status);
+  const r=await fetch('game.wasm?v=2f349dd2'); if(!r.ok)throw new Error('game.wasm '+r.status);
   if(!r.body)return r.arrayBuffer();
   const rd=r.body.getReader(),out=new Uint8Array(SIZE);let n=0;
   for(;;){const {done,value}=await rd.read();if(done)break;out.set(value,n);n+=value.length;const p=Math.min(99,Math.floor(n/SIZE*100));$('fill').style.width=p+'%';say('Đang tải game... '+p+'%')}
@@ -75,7 +75,7 @@ var Module={canvas:$('canvas'),print:console.log,printErr:console.warn,onAbort()
     $('tip').textContent=touch?'Cầm ngang máy, bật tiếng':'WASD đi, E chọn, Space nhảy, M bản đồ';
     $('go').onclick=start;
   }};
-grab().then(b=>{Module.wasmBinary=b;const s=document.createElement('script');s.src='game.js?v=0649162b';s.onerror=()=>fail('Mạng bị ngắt, chưa tải xong.');document.body.append(s)}).catch(()=>fail('Mạng bị ngắt, chưa tải xong.'));
+grab().then(b=>{Module.wasmBinary=b;const s=document.createElement('script');s.src='game.js?v=2f349dd2';s.onerror=()=>fail('Mạng bị ngắt, chưa tải xong.');document.body.append(s)}).catch(()=>fail('Mạng bị ngắt, chưa tải xong.'));
 function start(){
   if(started)return;started=true;
   if(touch&&document.fullscreenEnabled)document.documentElement.requestFullscreen().then(()=>screen.orientation.lock('landscape')).catch(()=>{});
